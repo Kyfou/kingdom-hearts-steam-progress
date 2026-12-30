@@ -1194,8 +1194,8 @@
   },
   "playtime": {
     "available": true,
-    "minutes": 9821,
-    "hours": 163.68
+    "minutes": 9849,
+    "hours": 164.15
   },
   "recentUnlocked": [
     {
@@ -1259,5 +1259,5 @@
       "unlockTime": "2026-09-05T12:31:01.000Z"
     }
   ],
-  "updatedAt": "2026-12-30T22:30:08.756Z"
+  "updatedAt": "2026-12-30T23:00:08.671Z"
 }
