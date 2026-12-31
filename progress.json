@@ -4,9 +4,9 @@
     "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
   },
   "achievements": {
-    "unlocked": 139,
+    "unlocked": 140,
     "total": 197,
-    "percent": 70.56,
+    "percent": 71.07,
     "items": [
       {
         "apiName": "ACH_001",
@@ -587,8 +587,8 @@
       {
         "apiName": "ACH_097",
         "displayName": "Collectionneur de cartes",
-        "unlocked": false,
-        "unlockTime": null
+        "unlocked": true,
+        "unlockTime": "2026-12-31T20:08:04.000Z"
       },
       {
         "apiName": "ACH_098",
@@ -1194,10 +1194,16 @@
   },
   "playtime": {
     "available": true,
-    "minutes": 9950,
-    "hours": 165.83
+    "minutes": 9980,
+    "hours": 166.33
   },
   "recentUnlocked": [
+    {
+      "apiName": "ACH_097",
+      "displayName": "Collectionneur de cartes",
+      "unlocked": true,
+      "unlockTime": "2026-12-31T20:08:04.000Z"
+    },
     {
       "apiName": "ACH_069",
       "displayName": "Maître ès tours",
@@ -1251,13 +1257,7 @@
       "displayName": "La voie de l'aube",
       "unlocked": true,
       "unlockTime": "2026-09-05T15:59:47.000Z"
-    },
-    {
-      "apiName": "ACH_077",
-      "displayName": "Triompher des Ténèbres",
-      "unlocked": true,
-      "unlockTime": "2026-09-05T15:53:47.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T20:00:08.656Z"
+  "updatedAt": "2026-12-31T20:30:08.933Z"
 }
