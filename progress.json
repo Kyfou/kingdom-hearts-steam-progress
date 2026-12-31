@@ -4,9 +4,9 @@
     "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
   },
   "achievements": {
-    "unlocked": 140,
+    "unlocked": 142,
     "total": 197,
-    "percent": 71.07,
+    "percent": 72.08,
     "items": [
       {
         "apiName": "ACH_001",
@@ -473,14 +473,14 @@
       {
         "apiName": "ACH_078",
         "displayName": "Archiviste - Sora",
-        "unlocked": false,
-        "unlockTime": null
+        "unlocked": true,
+        "unlockTime": "2026-12-31T21:53:43.000Z"
       },
       {
         "apiName": "ACH_079",
         "displayName": "Maître ès cartes - Sora",
-        "unlocked": false,
-        "unlockTime": null
+        "unlocked": true,
+        "unlockTime": "2026-12-31T21:53:43.000Z"
       },
       {
         "apiName": "ACH_080",
@@ -1194,10 +1194,22 @@
   },
   "playtime": {
     "available": true,
-    "minutes": 10040,
-    "hours": 167.33
+    "minutes": 10070,
+    "hours": 167.83
   },
   "recentUnlocked": [
+    {
+      "apiName": "ACH_078",
+      "displayName": "Archiviste - Sora",
+      "unlocked": true,
+      "unlockTime": "2026-12-31T21:53:43.000Z"
+    },
+    {
+      "apiName": "ACH_079",
+      "displayName": "Maître ès cartes - Sora",
+      "unlocked": true,
+      "unlockTime": "2026-12-31T21:53:43.000Z"
+    },
     {
       "apiName": "ACH_097",
       "displayName": "Collectionneur de cartes",
@@ -1245,19 +1257,7 @@
       "displayName": "Joueur doué - Riku",
       "unlocked": true,
       "unlockTime": "2026-09-05T15:59:47.000Z"
-    },
-    {
-      "apiName": "ACH_062",
-      "displayName": "Joueur novice - Riku",
-      "unlocked": true,
-      "unlockTime": "2026-09-05T15:59:47.000Z"
-    },
-    {
-      "apiName": "ACH_073",
-      "displayName": "La voie de l'aube",
-      "unlocked": true,
-      "unlockTime": "2026-09-05T15:59:47.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T21:30:08.220Z"
+  "updatedAt": "2026-12-31T22:00:08.849Z"
 }
