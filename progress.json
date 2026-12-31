@@ -4,9 +4,9 @@
     "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
   },
   "achievements": {
-    "unlocked": 138,
+    "unlocked": 139,
     "total": 197,
-    "percent": 70.05,
+    "percent": 70.56,
     "items": [
       {
         "apiName": "ACH_001",
@@ -419,8 +419,8 @@
       {
         "apiName": "ACH_069",
         "displayName": "Maître ès tours",
-        "unlocked": false,
-        "unlockTime": null
+        "unlocked": true,
+        "unlockTime": "2026-12-31T18:36:57.000Z"
       },
       {
         "apiName": "ACH_070",
@@ -1194,10 +1194,16 @@
   },
   "playtime": {
     "available": true,
-    "minutes": 9860,
-    "hours": 164.33
+    "minutes": 9890,
+    "hours": 164.83
   },
   "recentUnlocked": [
+    {
+      "apiName": "ACH_069",
+      "displayName": "Maître ès tours",
+      "unlocked": true,
+      "unlockTime": "2026-12-31T18:36:57.000Z"
+    },
     {
       "apiName": "ACH_081",
       "displayName": "Érudit - Sora",
@@ -1251,13 +1257,7 @@
       "displayName": "Triompher des Ténèbres",
       "unlocked": true,
       "unlockTime": "2026-09-05T15:53:47.000Z"
-    },
-    {
-      "apiName": "ACH_096",
-      "displayName": "Maître ès duels",
-      "unlocked": true,
-      "unlockTime": "2026-09-05T12:31:01.000Z"
     }
   ],
-  "updatedAt": "2026-12-31T15:30:08.682Z"
+  "updatedAt": "2026-12-31T19:00:09.207Z"
 }
